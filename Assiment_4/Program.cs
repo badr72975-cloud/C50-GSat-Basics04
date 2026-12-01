@@ -104,8 +104,12 @@ namespace Assiment_4
             #endregion
             #region Question10
             //10-Write a method PrintBookInfo(string title, int pages = 300) where pages is optional. Call it once with only a title, and once passing both a title and pages.
-            PrintBookInfo("clean code");
-            PrintBookInfo("sports", 450);
+            //PrintBookInfo("clean code");
+            //PrintBookInfo("sports", 450);
+            #endregion
+            #region Question 11
+            //11-Using the PrintBookInfo method from the question above, call it by naming the parameters, passing pages before title.
+            PrintBookInfo(pages:20,title:"sports");
             #endregion
 
 
@@ -115,6 +119,25 @@ namespace Assiment_4
         {
             Console.WriteLine($"title :{title} , pages :{pages}");
         }
+
+
+
+
+
+
+
+
+
+
+
+
+        //static void PrintBookInfo(string title, int pages = 300)
+        //{
+        //    Console.WriteLine($"title :{title} , pages :{pages}");
+        //}
+
+
+
 
         //public static bool TryGetPrice(string title, out double price)
         //{
