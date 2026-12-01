@@ -35,17 +35,37 @@ namespace Assiment_4
 
             #region Question4
             //4-Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code".
-            PrintBookTitle("Clean Code");
+            //PrintBookTitle("Clean Code");
+            #endregion
+
+            #region Question5
+            //5-Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable int pages = 400; and 
+            //print pages afterward. What do you expect to see, and why?
+
+            int pages = 400;
+            
+            AddBonusPages(pages);
+            Console.WriteLine(pages );
+
+            // i see 400 because i call by value for value type
+
+
+
             #endregion
 
         }
 
-
-
-        public static void PrintBookTitle(string title)
+        static void AddBonusPages(int pages )
         {
-            Console.WriteLine("Book title: " + title);
+            pages += 50;
         }
+
+
+
+        //public static void PrintBookTitle(string title)
+        //{
+        //    Console.WriteLine("Book title: " + title);
+        //}
 
 
 
