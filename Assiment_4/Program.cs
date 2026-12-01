@@ -91,16 +91,25 @@ namespace Assiment_4
 
             #region Question9
             //9-Write a method bool TryGetPrice (string title, out double price) that returns true and sets price to 25.5 if title is "Clean Code",
-            // otherwise returns false and sets price to 0. Call it 
+            // otherwise returns false and sets price to 0. Call it and print the price if found
             Console.WriteLine("Enter title :");
-            string? title =Console.ReadLine();
-            bool result = TryGetPrice (title!,out double price);
-            Console.WriteLine($"result :{result} , price : {price}");
+            string? title = Console.ReadLine();
+            bool result = TryGetPrice(title!, out double price);
+            if (result) 
+            { 
+                Console.WriteLine($"Price: {price}");
+            }
+            else
+                Console.WriteLine("Not found");
+            #endregion
+            #region Question10
+            //10-
             #endregion
 
 
 
         }
+
         public static bool TryGetPrice(string title, out double price)
         {
             if (title == "Clean Code")
@@ -108,7 +117,7 @@ namespace Assiment_4
                 price = 25.5;
                 return true;
             }
-                
+
             else
             {
                 price = 0;
