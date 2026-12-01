@@ -42,10 +42,10 @@ namespace Assiment_4
             //5-Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable int pages = 400; and 
             //print pages afterward. What do you expect to see, and why?
 
-            int pages = 400;
-            
-            AddBonusPages(pages);
-            Console.WriteLine(pages );
+            //int pages = 400;
+
+            //AddBonusPages(pages);
+            //Console.WriteLine(pages );
 
             // i see 400 because i call by value for value type
 
@@ -53,12 +53,28 @@ namespace Assiment_4
 
             #endregion
 
+            #region Question6
+            //6-Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it 
+            //with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to see, and why?
+            double[] prices = { 25.5, 40.0 };
+            ApplyDiscount( prices);
+            Console.WriteLine(prices[0]);
+            // i see 20.5 because changes update the same data it memory
+
+            #endregion
+
+        }
+        static void ApplyDiscount(double[] prices)
+        {
+             prices[0] -= 5;
         }
 
-        static void AddBonusPages(int pages )
-        {
-            pages += 50;
-        }
+
+
+        //static void AddBonusPages(int pages )
+        //{
+        //    pages += 50;
+        //}
 
 
 
