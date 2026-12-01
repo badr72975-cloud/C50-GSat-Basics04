@@ -109,16 +109,31 @@ namespace Assiment_4
             #endregion
             #region Question 11
             //11-Using the PrintBookInfo method from the question above, call it by naming the parameters, passing pages before title.
-            PrintBookInfo(pages:20,title:"sports");
+            // PrintBookInfo(pages:20,title:"sports");
+            #endregion
+            #region Question 12
+            //12-Write a method PrintAllTitles(params string[] titles) that prints each title on its own line. Call it with three book titles.
+            PrintAllTitles("sports", "foot ball","boxing");
             #endregion
 
 
 
         }
-        static void PrintBookInfo(string title, int pages = 300)
+        static void PrintAllTitles(params string[] titles)
         {
-            Console.WriteLine($"title :{title} , pages :{pages}");
+            foreach (var title in titles)
+            {
+                Console.WriteLine(title);
+
+            }
         }
+
+
+
+        //static void PrintBookInfo(string title, int pages = 300)
+        //{
+        //    Console.WriteLine($"title :{title} , pages :{pages}");
+        //}
 
 
 
