@@ -56,7 +56,7 @@ namespace Assiment_4
             #region Question6
             //6-Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it 
             //with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to see, and why?
-            //double[] prices = { 25.5, 40.0 };
+            double[] prices = { 25.5, 40.0 };
             //ApplyDiscount( prices);
             //Console.WriteLine(prices[0]);
             // i see 20.5 because changes update the same data it memory
@@ -66,22 +66,46 @@ namespace Assiment_4
             //7-Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. Call it and
             // print pages afterward. How is the result different from question 5?
 
-            int pages = 400;
+            //int pages = 400;
 
-            AddBonusPages(ref pages);
-            Console.WriteLine(pages);
+            //AddBonusPages(ref pages);
+            //Console.WriteLine(pages);
 
             //result is 450 because calling by refrence for value type 
             // i changed apdate in variable and value together
 
 
             #endregion
+            #region Question8
+            //8-Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new array { 10.0, 12.5, 15.0 }.
+            // Call it with your prices array and print prices.Length afterward.
+
+            
+            ReplaceArray(ref prices);
+            Console.WriteLine(prices.Length);
+
+
+
+
+            #endregion
 
         }
-        static void AddBonusPages(ref int pages)
+        public static void ReplaceArray(ref double[] prices)
         {
-            pages += 50;
+            prices = new[] { 10.0, 12.5, 15.0 };
         }
+
+
+
+
+
+
+
+
+        //static void AddBonusPages(ref int pages)
+        //{
+        //    pages += 50;
+        //}
 
 
 
